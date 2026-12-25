@@ -44,7 +44,7 @@ jobs:
         # the operator's auto-memory) is the right place to ensure all
         # manifest files carry proper identity blocks.
         continue-on-error: true
-        uses: hyperpolymath/deed-ecosystem/validate-action@1a090bb2f4588a51a682edc4c570472ced0e67d8 # main
+        uses: hyperpolymath/deed-ecosystem/validate-action@f0fcbcd6097b847a6b32fe0ee10cec3f1864f8cf # main
         with:
           path: '.'
           strict: 'false'
@@ -96,7 +96,7 @@ jobs:
         # magic-number headers) are a template-init pass concern, not
         # something to block Dogfood Gate on.
         continue-on-error: true
-        uses: hyperpolymath/k9-ecosystem/validate-action@f2d0ba5c1ef1fec94c46afdc3191df73fb58f2c6 # main
+        uses: hyperpolymath/k9-ecosystem/validate-action@4dddc3999d56caad60cc78d7dd8629d4dd824cae # main
         with:
           path: '.'
           strict: 'false'
