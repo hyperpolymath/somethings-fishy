@@ -44,7 +44,7 @@ jobs:
         # the operator's auto-memory) is the right place to ensure all
         # manifest files carry proper identity blocks.
         continue-on-error: true
-        uses: hyperpolymath/deed-ecosystem/validate-action@f0fcbcd6097b847a6b32fe0ee10cec3f1864f8cf # main
+        uses: hyperpolymath/deed-ecosystem/validate-action@be028e3c7893c4681b74ca253e4054b9766aad1f # main
         with:
           path: '.'
           strict: 'false'
